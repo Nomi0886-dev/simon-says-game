@@ -1,0 +1,98 @@
+body{
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    font-family: serif;
+}
+
+.simon{
+    margin: 0;
+        color: blueviolet;
+    font-family: cursive;
+}
+.containor{
+        width: 55vw;
+    margin: 0 auto;
+}
+
+.btn-containor{
+    width: 109%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.btn{
+    background-color: aquamarine;
+    width: 170px;
+    height: 160px;
+    margin : 1rem;
+    border-radius : 15px;
+    border : 2px solid black;
+}
+
+.highest{
+    margin: 0;
+}
+
+.red{
+    background-color: rgba(255, 0, 0, 0.849);
+}
+.yellow{
+    background-color: rgba(255, 255, 0, 0.849);
+}
+
+.green{
+    background-color: rgba(0, 128, 0, 0.849);
+}
+ 
+.purple{
+    background-color: rgba(128, 0, 128, 0.849);
+}
+
+.voilet{
+    background-color: rgba(238, 130, 238, 0.849);
+}
+
+.pink{
+    background-color: rgb(234 52 84 / 92%);
+}
+
+.flash {
+    background-color: white;
+}
+
+.userFlash{
+    background-color: green;
+}
+
+span{
+    color: blue;
+    font-size: xx-large;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+@media only screen  and (max-width : 540px){
+    .btn{
+    width: 130px;
+    height: 150px;
+    margin: 10px;
+    }
+    .containor{
+        width: 100vw;
+    }
+    button{
+        margin-left: 75%;
+    }
+
+}
+@media (min-width : 550px) and (max-width : 1024px){
+    button{
+        margin-left: 65%;
+         margin-top: -10%;
+    }
+}
+
