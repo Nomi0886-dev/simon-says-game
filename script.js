@@ -16,6 +16,12 @@ document.addEventListener("keypress", function() {
         levelUp();
     }
 });
+document.addEventListener("touchstart", function () {
+    if(!started){
+        started= true;
+        levelUp();
+    }
+})
 
 function gameFlash(btn) {
     btn.classList.add("flash");
@@ -39,11 +45,8 @@ function levelUp() {
 
     let randomIdx = Math.floor(Math.random() * btns.length);
     let randomClr = btns[randomIdx];
-    console.log(randomIdx);
-    console.log(randomClr);
     let randomBtn = document.querySelector(`.${randomClr}`);
     gamSeq.push(randomClr);
-    console.log(gamSeq);
 
     gameFlash(randomBtn);
 }
@@ -74,6 +77,7 @@ function btnPress() {
 
     let userClr = btn.getAttribute("id");
     userSeq.push(userClr);
+    console.log(gamSeq);
 
     checkAns(userSeq.length - 1);
 }
@@ -90,3 +94,13 @@ function reset() {
     userSeq = [];
     level = 0;
 }
+
+function startGame(event) {
+    if (!started){
+        event.preventDefault();
+        started = true;
+        levelUp();
+    }
+}
+
+
